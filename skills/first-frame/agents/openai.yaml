@@ -1,0 +1,4 @@
+interface:
+  display_name: "First Frame"
+  short_description: "Build a custom intro from a live hero or logo"
+  default_prompt: "Use $first-frame to create a skippable entrance from an existing element on my landing page and preserve its final design."
